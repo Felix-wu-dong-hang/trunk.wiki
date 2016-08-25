@@ -1,4 +1,5 @@
 打开 git bash here
+
 git clone https://github.com/Felix-wu-dong-hang/trunk
 git checkout +文件名    恢复本地删除的文件
 git init wdh   创建新的分支仓库
